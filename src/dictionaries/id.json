@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Kedai Kopi Senja",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -21,7 +21,7 @@
     "home": "Beranda",
     "about": "Tentang",
     "contact": "Kontak",
-    "menu": "Menu",
+    "menu": "Lihat Menu",
     "language": "Bahasa"
   },
   "theme": {
@@ -31,40 +31,40 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "Kedai Kopi Senja",
+    "subtitle": "Kopi susu gula aren rumahan dari Kotagede, Yogyakarta.",
+    "description": "Pesan langsung via WhatsApp, GoFood, ShopeeFood, atau mampir ke kedai.",
+    "templates": "Menu Favorit",
+    "learning": "Lokasi Kedai",
+    "deployNow": "Pesan WhatsApp",
+    "documentation": "Lihat Menu"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Kedai Kopi Senja — Kopi Susu Gula Aren Kotagede, Yogyakarta",
+    "description": "Tautan resmi Kedai Kopi Senja Yogyakarta: pesan cepat via WhatsApp, GoFood, ShopeeFood, promo aktif, daftar menu, dan lokasi Google Maps."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Tautan yang kamu tuju sudah dipindah atau tidak tersedia. Yuk kembali ke halaman utama Kedai Kopi Senja.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} Kedai Kopi Senja · Kotagede, Yogyakarta",
+    "madeWith": "Diseduh hangat setiap hari"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
     "subtitle": "Keamanan tingkat tinggi & URL yang bersih untuk Next.js",
     "intro": "Halaman ini menunjukkan implementasi dari dua teknik pengamanan ID yang telah diintegrasikan ke dalam template ini.",
     "obfuscationTitle": "1. Penyamaran ID (Sqids)",
-    "obfuscationDesc": "Mengubah ID integer berurutan (misal dari database) menjadi string acak pendek dan ramah URL. Cocok untuk menyembunyikan ID agar tidak ditebak.",
+    "obfuscationDesc": "Mengubah ID integer berurutan menjadi string acak pendek dan ramah URL.",
     "obfuscationPlaceholder": "Masukkan ID angka positif (misal: 12345)",
     "obfuscateButton": "Samarkan ID",
     "deobfuscateButton": "Kembalikan ID",
     "encryptionTitle": "2. Enkripsi Kriptografis (AES-256-GCM)",
-    "encryptionDesc": "Enkripsi tingkat tinggi yang aman, terautentikasi (AES-GCM), dan anti-manipulasi. Hanya berjalan di sisi server (Server Component / Action).",
+    "encryptionDesc": "Enkripsi tingkat tinggi yang aman dan terautentikasi di sisi server.",
     "encryptionPlaceholder": "Masukkan teks atau UUID sensitif",
     "encryptButton": "Enkripsi Teks",
     "decryptButton": "Dekripsi Teks",
@@ -74,5 +74,56 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "microsite": {
+    "verifiedLabel": "Kedai lokal Kotagede",
+    "shareButton": "Bagikan",
+    "qrButton": "QR Kasir",
+    "linkCopied": "Tautan disalin",
+    "addressCopied": "Alamat disalin",
+    "copyAddress": "Salin alamat",
+    "openNow": "Buka Sekarang",
+    "closingSoon": "Segera Tutup",
+    "closedNow": "Sedang Tutup",
+    "until": "s.d.",
+    "opensAt": "Buka lagi",
+    "wibSuffix": "WIB",
+    "promoLabel": "Promo Aktif",
+    "copyPromoCode": "Salin Kode",
+    "promoCopied": "Kode Disalin",
+    "claimViaWa": "Klaim via WA",
+    "linksHeading": "Tautan & Pesan Cepat",
+    "bestSellersHeading": "Menu Paling Dicari",
+    "seeAllMenu": "Semua Menu",
+    "orderNow": "Pesan",
+    "locationHeading": "Lokasi & Jam Buka",
+    "todayLabel": "Hari ini",
+    "openInMaps": "Buka di Google Maps",
+    "socialsHeading": "Ikuti Keseharian Kami",
+    "qrModalTitle": "QR Code Kedai Kopi Senja",
+    "qrModalDesc": "Scan untuk membuka tautan bio, promo aktif, dan daftar menu langsung dari meja kasir.",
+    "qrCopyLink": "Salin Tautan",
+    "qrPrint": "Cetak QR",
+    "qrNativeShare": "Kirim ke Aplikasi",
+    "closeModal": "Tutup modal",
+    "days": {
+      "mon": "Senin",
+      "tue": "Selasa",
+      "wed": "Rabu",
+      "thu": "Kamis",
+      "fri": "Jumat",
+      "sat": "Sabtu",
+      "sun": "Minggu"
+    }
+  },
+  "menu": {
+    "pageTitle": "Daftar Menu",
+    "pageSubtitle": "Harga sama untuk pesan langsung di kedai maupun WhatsApp pick-up. Manis dan es bisa disesuaikan.",
+    "backToBio": "Kembali",
+    "allCategories": "Semua",
+    "orderViaWa": "Pesan via WA",
+    "priceNote": "Belum termasuk ongkir kurir instan. Untuk pesanan acara kantor (min. 15 cup), hubungi WhatsApp.",
+    "emptyState": "Belum ada menu pada kategori ini.",
+    "askCustom": "Tanya Menu / Request Es & Gula"
   }
 }

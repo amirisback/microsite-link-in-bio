@@ -1,15 +1,28 @@
-import Image from "next/image";
-import Link from "next/link";
 import { getCurrentDictionary } from "@/lib/i18n-server";
 import { generateWebsiteJsonLd } from "@/lib/seo";
+import {
+  bestSellerItems,
+  cafeProfile,
+  mainActionLinks,
+  socialLinks,
+} from "@/data/cafe-data";
+import { getStoreStatus } from "@/lib/operating-hours";
+import { ProfileHeader } from "@/app/_components/profile-header";
+import { PromoBanner } from "@/app/_components/promo-banner";
+import { LinkButton } from "@/app/_components/link-button";
+import { BestsellerCarousel } from "@/app/_components/bestseller-carousel";
+import { LocationCard } from "@/app/_components/location-card";
+import { SocialBar } from "@/app/_components/social-bar";
+import { MicrositeFooter } from "@/app/_components/microsite-footer";
 
 export default async function Home() {
   const { locale, dict } = await getCurrentDictionary();
   const websiteJsonLd = generateWebsiteJsonLd(locale);
+  const initialStatus = getStoreStatus(cafeProfile.operatingHours, new Date());
+  const year = new Date().getFullYear().toString();
 
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      {/* JSON-LD Structured Data — WebSite */}
+    <div className="microsite-backdrop flex flex-1 justify-center sm:px-4 sm:py-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -17,75 +30,84 @@ export default async function Home() {
         }}
       />
 
-      <header className="w-full max-w-3xl flex justify-between items-center px-8 pt-8 sm:px-16">
-        <div className="text-sm font-semibold tracking-wide text-zinc-600 dark:text-zinc-400">
-          {dict.common.appName}
-        </div>
-        {/* Switchers disiapkan tetapi default di-hide/gone sampai ada request show dari user */}
-      </header>
-
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-24 px-8 sm:px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+      <main className="flex w-full max-w-[460px] flex-col gap-5 bg-background px-4 pt-4 pb-8 sm:rounded-[2rem] sm:border sm:border-border sm:px-5 sm:pt-5 sm:pb-7 sm:shadow-lg sm:shadow-primary/5">
+        <ProfileHeader
+          profile={cafeProfile}
+          initialStatus={initialStatus}
+          labels={{
+            verifiedLabel: dict.microsite.verifiedLabel,
+            shareButton: dict.microsite.shareButton,
+            qrButton: dict.microsite.qrButton,
+            linkCopied: dict.microsite.linkCopied,
+            openNow: dict.microsite.openNow,
+            closingSoon: dict.microsite.closingSoon,
+            closedNow: dict.microsite.closedNow,
+            until: dict.microsite.until,
+            opensAt: dict.microsite.opensAt,
+            wibSuffix: dict.microsite.wibSuffix,
+            qrModalTitle: dict.microsite.qrModalTitle,
+            qrModalDesc: dict.microsite.qrModalDesc,
+            qrCopyLink: dict.microsite.qrCopyLink,
+            qrPrint: dict.microsite.qrPrint,
+            qrNativeShare: dict.microsite.qrNativeShare,
+            closeModal: dict.microsite.closeModal,
+            days: dict.microsite.days,
+          }}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            {dict.home.subtitle}
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            {dict.home.description}{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              {dict.home.templates}
-            </a>{" "}
-            {dict.common.or}{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              {dict.home.learning}
-            </a>
-            .
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row w-full sm:w-auto">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            {dict.home.deployNow}
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {dict.home.documentation}
-          </a>
-          <Link
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-indigo-500/30 bg-indigo-500/10 px-5 text-indigo-600 dark:text-indigo-400 transition-colors hover:bg-indigo-500/20 md:w-[158px]"
-            href="/demo-encryption"
-          >
-            Demo Page
-          </Link>
-        </div>
+
+        <PromoBanner
+          promo={cafeProfile.activePromo}
+          whatsappNumber={cafeProfile.whatsappNumber}
+          labels={{
+            promoLabel: dict.microsite.promoLabel,
+            copyPromoCode: dict.microsite.copyPromoCode,
+            promoCopied: dict.microsite.promoCopied,
+            claimViaWa: dict.microsite.claimViaWa,
+          }}
+        />
+
+        <section aria-labelledby="links-heading" className="space-y-2.5">
+          <h2 id="links-heading" className="sr-only">
+            {dict.microsite.linksHeading}
+          </h2>
+          {mainActionLinks.map((item) => (
+            <LinkButton key={item.id} item={item} />
+          ))}
+        </section>
+
+        <BestsellerCarousel
+          items={bestSellerItems}
+          labels={{
+            heading: dict.microsite.bestSellersHeading,
+            seeAll: dict.microsite.seeAllMenu,
+          }}
+        />
+
+        <LocationCard
+          brandName={cafeProfile.name}
+          location={cafeProfile.location}
+          operatingHours={cafeProfile.operatingHours}
+          currentDayKey={initialStatus.currentDayKey}
+          labels={{
+            heading: dict.microsite.locationHeading,
+            todayLabel: dict.microsite.todayLabel,
+            copyAddress: dict.microsite.copyAddress,
+            addressCopied: dict.microsite.addressCopied,
+            openInMaps: dict.microsite.openInMaps,
+            wibSuffix: dict.microsite.wibSuffix,
+            days: dict.microsite.days,
+          }}
+        />
+
+        <SocialBar
+          items={socialLinks}
+          heading={dict.microsite.socialsHeading}
+        />
+
+        <MicrositeFooter
+          copyright={dict.footer.copyright.replace("{year}", year)}
+          tagline={dict.footer.madeWith}
+        />
       </main>
     </div>
   );

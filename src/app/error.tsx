@@ -13,8 +13,8 @@ export default function Error({
     <ErrorFallback
       error={error}
       retry={retry}
-      title="Terjadi Kesalahan"
-      description="Maaf, terjadi kesalahan saat memproses halaman ini. Silakan coba lagi atau kembali ke beranda."
+      title="Sedang Ada Kendala"
+      description="Maaf, halaman Kedai Kopi Senja gagal dimuat sementara. Silakan coba muat ulang atau kembali ke beranda."
       logLabel="[Route Error Boundary]:"
     />
   );

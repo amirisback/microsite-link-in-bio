@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Kedai Kopi Senja",
+    short_name: "KopiSenja",
+    description:
+      "Microsite resmi Kedai Kopi Senja Yogyakarta — pesan kopi susu gula aren via WhatsApp, GoFood, ShopeeFood, dan cek lokasi.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#faf6f0",
+    theme_color: "#92400e",
     icons: [
       {
         src: "/icon-192x192.png",

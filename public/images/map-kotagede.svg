@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200" role="img" aria-label="Peta Lokasi Kedai Kopi Senja Kotagede Yogyakarta">
+  <rect width="420" height="200" fill="#f3eadf"/>
+  <!-- Neighborhood blocks -->
+  <rect x="16" y="14" width="96" height="62" rx="10" fill="#e8dac8"/>
+  <rect x="134" y="14" width="128" height="62" rx="10" fill="#e8dac8"/>
+  <rect x="284" y="14" width="120" height="62" rx="10" fill="#e8dac8"/>
+  <rect x="16" y="100" width="144" height="84" rx="10" fill="#e8dac8"/>
+  <rect x="184" y="100" width="118" height="84" rx="10" fill="#e2d1bc"/>
+  <rect x="324" y="100" width="80" height="84" rx="10" fill="#e8dac8"/>
+  <!-- Park / green corner -->
+  <rect x="26" y="112" width="54" height="36" rx="8" fill="#c7ddb5"/>
+  <rect x="336" y="24" width="54" height="36" rx="8" fill="#c7ddb5"/>
+  <!-- Main Roads -->
+  <path d="M0 88 L420 88" stroke="#ffffff" stroke-width="18"/>
+  <path d="M123 0 L123 88" stroke="#ffffff" stroke-width="12"/>
+  <path d="M273 0 L273 88" stroke="#ffffff" stroke-width="12"/>
+  <path d="M172 88 L172 200" stroke="#ffffff" stroke-width="14"/>
+  <path d="M313 88 L313 200" stroke="#ffffff" stroke-width="12"/>
+  <path d="M0 156 L420 156" stroke="#ffffff" stroke-width="8" stroke-dasharray="10 8" opacity="0.65"/>
+  <!-- Subtle road labels -->
+  <text x="64" y="92" font-family="sans-serif" font-size="9" font-weight="600" fill="#6f5642">Jl. Kemasan</text>
+  <text x="332" y="92" font-family="sans-serif" font-size="9" font-weight="600" fill="#6f5642">Jl. Mondorakan</text>
+  <text x="196" y="148" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#6f5642">Pasar Legi</text>
+  <!-- Pin pulse rings -->
+  <circle cx="216" cy="88" r="28" fill="#92400e" fill-opacity="0.14"/>
+  <circle cx="216" cy="88" r="18" fill="#92400e" fill-opacity="0.22"/>
+  <!-- Map pin -->
+  <path d="M216 44 C198 44 188 57 188 70 C188 89 216 112 216 112 C216 112 244 89 244 70 C244 57 234 44 216 44 Z" fill="#92400e" stroke="#fef9f3" stroke-width="3"/>
+  <circle cx="216" cy="69" r="9" fill="#fbbf24"/>
+  <!-- Floating badge -->
+  <rect x="242" y="34" width="136" height="28" rx="14" fill="#3b1d0b"/>
+  <text x="310" y="52" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#fef6ec">Kedai Kopi Senja</text>
+</svg>

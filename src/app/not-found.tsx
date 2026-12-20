@@ -5,26 +5,32 @@ export default async function NotFound() {
   const { dict } = await getCurrentDictionary();
 
   return (
-    <main className="flex flex-1 flex-col items-center justify-center bg-background px-6 py-24 text-foreground">
-      <div className="w-full max-w-md rounded-xl border border-border bg-card p-8 text-center shadow-xs">
-        <p className="text-sm font-semibold tracking-widest text-muted-foreground uppercase">
+    <div className="microsite-backdrop flex flex-1 items-center justify-center px-4 py-12">
+      <main className="w-full max-w-[460px] rounded-3xl border border-border bg-card p-8 text-center shadow-sm">
+        <p className="font-mono text-xs font-semibold tracking-widest text-primary uppercase">
           404
         </p>
-        <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
+        <h1 className="mt-2 text-2xl font-bold tracking-tight text-foreground">
           {dict.error.notFound}
         </h1>
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           {dict.error.notFoundDescription}
         </p>
-        <div className="mt-8 flex justify-center">
+        <div className="mt-7 flex flex-col gap-2.5">
           <Link
             href="/"
-            className="inline-flex h-11 items-center justify-center rounded-full bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            className="inline-flex h-12 items-center justify-center rounded-2xl bg-primary px-6 text-sm font-semibold text-primary-foreground transition-transform hover:opacity-95 active:scale-[0.98]"
           >
             {dict.error.goHome}
           </Link>
+          <Link
+            href="/menu"
+            className="inline-flex h-11 items-center justify-center rounded-2xl border border-border bg-secondary px-6 text-sm font-medium text-secondary-foreground transition-colors hover:bg-muted active:scale-[0.98]"
+          >
+            {dict.nav.menu}
+          </Link>
         </div>
-      </div>
-    </main>
+      </main>
+    </div>
   );
 }

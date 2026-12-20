@@ -13,12 +13,12 @@ export default function GlobalError({
   return (
     <html lang="id" className="h-full antialiased">
       <body className="flex min-h-full flex-col bg-background text-foreground">
-        <title>Kesalahan Aplikasi — Amir App</title>
+        <title>Kendala Aplikasi — Kedai Kopi Senja</title>
         <ErrorFallback
           error={error}
           retry={retry}
-          title="Kesalahan Sistem"
-          description="Terjadi kesalahan fatal pada aplikasi. Silakan muat ulang atau kembali ke beranda."
+          title="Kendala Sistem"
+          description="Terjadi kendala pada aplikasi Kedai Kopi Senja. Silakan coba lagi atau kembali ke beranda."
           logLabel="[Global Error Boundary]:"
         />
       </body>

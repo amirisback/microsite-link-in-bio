@@ -1,0 +1,79 @@
+{
+  "mainLinks": [
+    {
+      "id": "whatsapp-order",
+      "title": "Pesan Langsung via WhatsApp",
+      "subtitle": "Pick-up bebas antre & pesan acara kantor",
+      "href": "https://wa.me/6281234567890?text=Halo%20Kedai%20Kopi%20Senja%2C%20saya%20mau%20pesan%20kopi%20untuk%20hari%20ini.",
+      "icon": "whatsapp",
+      "badge": "Respon Cepat",
+      "emphasis": "primary",
+      "external": true
+    },
+    {
+      "id": "gofood-grabfood",
+      "title": "GoFood & GrabFood",
+      "subtitle": "Antar instan area Kota Yogyakarta & Bantul",
+      "href": "https://gofood.co.id/",
+      "icon": "delivery",
+      "badge": "Gratis Ongkir",
+      "emphasis": "default",
+      "external": true
+    },
+    {
+      "id": "shopeefood-tokopedia",
+      "title": "ShopeeFood & Tokopedia",
+      "subtitle": "Beli kopi botolan 1L & voucher hemat",
+      "href": "https://shopee.co.id/",
+      "icon": "marketplace",
+      "badge": "Promo 1L",
+      "emphasis": "default",
+      "external": true
+    },
+    {
+      "id": "quick-menu",
+      "title": "Lihat Menu & Harga Ringkas",
+      "subtitle": "Kopi susu, non-kopi, camilan & kemasan liter",
+      "href": "/menu",
+      "icon": "menu",
+      "badge": "Favorit",
+      "emphasis": "default",
+      "external": false
+    },
+    {
+      "id": "maps-location",
+      "title": "Petunjuk Arah Kedai",
+      "subtitle": "Jl. Kemasan No. 42, Kotagede, Yogyakarta",
+      "href": "https://maps.google.com/?q=-7.8266,110.3999",
+      "icon": "map",
+      "emphasis": "default",
+      "external": true
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "href": "https://instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "href": "https://tiktok.com/",
+      "icon": "tiktok"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "href": "https://youtube.com/",
+      "icon": "youtube"
+    },
+    {
+      "id": "threads",
+      "label": "Threads",
+      "href": "https://threads.net/",
+      "icon": "threads"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Kedai Kopi Senja",
+  "handle": "@kedaikopisenja.yk",
+  "bio": "Kopi susu gula aren rumahan dari Kotagede, Yogyakarta. Diseduh segar setiap pagi dengan gula aren organik Kulon Progo.",
+  "avatar": "/images/avatar-senja.svg",
+  "whatsappNumber": "6281234567890",
+  "siteUrl": "https://kedaikopisenja.id",
+  "location": {
+    "address": "Jl. Kemasan No. 42, Prenggan, Kotagede, Kota Yogyakarta, DIY 55172",
+    "landmark": "120m utara Pasar Legi Kotagede",
+    "mapsUrl": "https://maps.google.com/?q=-7.8266,110.3999",
+    "mapPreviewImage": "/images/map-kotagede.svg",
+    "coordinates": {
+      "lat": -7.8266,
+      "lng": 110.3999
+    }
+  },
+  "operatingHours": [
+    { "day": "mon", "open": "08:00", "close": "21:00" },
+    { "day": "tue", "open": "08:00", "close": "21:00" },
+    { "day": "wed", "open": "08:00", "close": "21:00" },
+    { "day": "thu", "open": "08:00", "close": "21:00" },
+    { "day": "fri", "open": "13:00", "close": "22:00" },
+    { "day": "sat", "open": "07:30", "close": "22:00" },
+    { "day": "sun", "open": "07:30", "close": "22:00" }
+  ],
+  "activePromo": {
+    "code": "SENJA20",
+    "title": "Hemat 20% Kopi Susu Gula Aren",
+    "description": "Khusus pesan pick-up via WhatsApp sebelum pukul 17:00 WIB. Berlaku untuk pembelian minimal 2 cup.",
+    "validUntil": "31 Desember 2026",
+    "whatsappMessage": "Halo Kedai Kopi Senja, saya mau klaim promo kode *SENJA20* (Hemat 20% Kopi Susu Gula Aren, min. 2 cup). Masih tersedia?"
+  }
+}

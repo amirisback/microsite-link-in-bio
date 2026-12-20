@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
 import { seoConfig } from "@/lib/seo";
 
-// Add all your static routes here
 const staticRoutes = [
-  "", // Homepage
+  "", // Microsite Homepage
+  "/menu", // Quick Menu List
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Kedai Kopi Senja",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -21,7 +21,7 @@
     "home": "Home",
     "about": "About",
     "contact": "Contact",
-    "menu": "Menu",
+    "menu": "View Menu",
     "language": "Language"
   },
   "theme": {
@@ -31,40 +31,40 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "title": "Kedai Kopi Senja",
+    "subtitle": "Homemade palm-sugar iced milk coffee from Kotagede, Yogyakarta.",
+    "description": "Order via WhatsApp, GoFood, ShopeeFood, or visit our little corner.",
+    "templates": "Favorite Menu",
+    "learning": "Store Location",
+    "deployNow": "Order WhatsApp",
+    "documentation": "View Menu"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "Kedai Kopi Senja — Palm Sugar Milk Coffee Kotagede, Yogyakarta",
+    "description": "Official link-in-bio for Kedai Kopi Senja Yogyakarta: order via WhatsApp, GoFood, ShopeeFood, active promos, menu, and Google Maps location."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "The link you followed may have moved or is unavailable. Head back to Kedai Kopi Senja.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} Kedai Kopi Senja · Kotagede, Yogyakarta",
+    "madeWith": "Brewed warm every day"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
     "subtitle": "High security & clean URLs for Next.js",
-    "intro": "This page demonstrates the implementation of two ID security techniques that have been integrated into this template.",
+    "intro": "This page demonstrates the implementation of two ID security techniques integrated into this template.",
     "obfuscationTitle": "1. ID Obfuscation (Sqids)",
-    "obfuscationDesc": "Converts sequential database integer IDs into short, unique, and URL-friendly strings. Perfect for hiding IDs from being guessed.",
+    "obfuscationDesc": "Converts sequential integer IDs into short, URL-friendly strings.",
     "obfuscationPlaceholder": "Enter positive number ID (e.g. 12345)",
     "obfuscateButton": "Obfuscate ID",
     "deobfuscateButton": "Deobfuscate ID",
     "encryptionTitle": "2. Cryptographic Encryption (AES-256-GCM)",
-    "encryptionDesc": "High-security, authenticated, and tamper-proof AES-GCM encryption. Runs exclusively on the server (Server Component / Action).",
+    "encryptionDesc": "Authenticated server-side encryption with AES-256-GCM.",
     "encryptionPlaceholder": "Enter sensitive text or UUID",
     "encryptButton": "Encrypt Text",
     "decryptButton": "Decrypt Text",
@@ -74,5 +74,56 @@
     "errorInvalidNumber": "Please enter a valid positive number.",
     "errorEmptyText": "Text cannot be empty.",
     "success": "Success!"
+  },
+  "microsite": {
+    "verifiedLabel": "Kotagede local roastery",
+    "shareButton": "Share",
+    "qrButton": "Counter QR",
+    "linkCopied": "Link copied",
+    "addressCopied": "Address copied",
+    "copyAddress": "Copy address",
+    "openNow": "Open Now",
+    "closingSoon": "Closing Soon",
+    "closedNow": "Closed Now",
+    "until": "until",
+    "opensAt": "Opens",
+    "wibSuffix": "WIB",
+    "promoLabel": "Active Promo",
+    "copyPromoCode": "Copy Code",
+    "promoCopied": "Code Copied",
+    "claimViaWa": "Claim via WA",
+    "linksHeading": "Quick Order & Links",
+    "bestSellersHeading": "Best Sellers",
+    "seeAllMenu": "Full Menu",
+    "orderNow": "Order",
+    "locationHeading": "Location & Hours",
+    "todayLabel": "Today",
+    "openInMaps": "Open in Google Maps",
+    "socialsHeading": "Follow Our Daily Brew",
+    "qrModalTitle": "Kedai Kopi Senja QR Code",
+    "qrModalDesc": "Scan to open our bio links, active promos, and menu right from the counter.",
+    "qrCopyLink": "Copy Link",
+    "qrPrint": "Print QR",
+    "qrNativeShare": "Share to App",
+    "closeModal": "Close modal",
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  },
+  "menu": {
+    "pageTitle": "Quick Menu",
+    "pageSubtitle": "Same prices for walk-in and WhatsApp pick-up. Adjust ice and sweetness anytime.",
+    "backToBio": "Back",
+    "allCategories": "All",
+    "orderViaWa": "Order via WA",
+    "priceNote": "Instant courier fee excluded. For office events (min. 15 cups), chat via WhatsApp.",
+    "emptyState": "No menu items in this category yet.",
+    "askCustom": "Ask Custom Sweetness / Ice"
   }
 }

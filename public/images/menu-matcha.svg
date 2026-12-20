@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Matcha Uji Oat Latte">
+  <defs>
+    <linearGradient id="bgMatcha" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5ec"/>
+      <stop offset="100%" stop-color="#d7e4c8"/>
+    </linearGradient>
+    <linearGradient id="drinkMatcha" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4d7c0f"/>
+      <stop offset="40%" stop-color="#84cc16"/>
+      <stop offset="68%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#f3eadb"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="url(#bgMatcha)"/>
+  <ellipse cx="120" cy="154" rx="46" ry="9" fill="#365314" opacity="0.16"/>
+  <path d="M84 48 L156 48 L146 144 Q145 152 136 152 L104 152 Q95 152 94 144 Z" fill="url(#drinkMatcha)" stroke="#3f6212" stroke-opacity="0.2" stroke-width="2.5"/>
+  <path d="M88 86 Q106 100 124 88 Q140 100 151 90" fill="none" stroke="#4d7c0f" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <rect x="97" y="58" width="21" height="20" rx="5" transform="rotate(-10 107 68)" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="122" y="64" width="21" height="20" rx="5" transform="rotate(11 132 74)" fill="#ffffff" fill-opacity="0.45"/>
+  <rect x="79" y="42" width="82" height="7" rx="3.5" fill="#4d7c0f"/>
+  <path d="M126 42 L139 14" stroke="#365314" stroke-width="6" stroke-linecap="round"/>
+</svg>

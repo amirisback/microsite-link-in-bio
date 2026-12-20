@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Es Cokelat Rempah Jogja">
+  <defs>
+    <linearGradient id="bgCokelat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e6dc"/>
+      <stop offset="100%" stop-color="#dfc3b0"/>
+    </linearGradient>
+    <linearGradient id="drinkCokelat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3d22"/>
+      <stop offset="55%" stop-color="#4b2111"/>
+      <stop offset="100%" stop-color="#2b1209"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="url(#bgCokelat)"/>
+  <ellipse cx="120" cy="154" rx="46" ry="9" fill="#2b1209" opacity="0.22"/>
+  <path d="M84 46 L156 46 L146 144 Q145 152 136 152 L104 152 Q95 152 94 144 Z" fill="url(#drinkCokelat)"/>
+  <!-- Foam cream top -->
+  <path d="M84 48 Q102 36 120 48 Q138 36 156 48 L155 62 L85 62 Z" fill="#fef3e2"/>
+  <!-- Cinnamon stick -->
+  <path d="M132 54 L152 18" stroke="#9a3412" stroke-width="8" stroke-linecap="round"/>
+  <path d="M132 54 L152 18" stroke="#d97706" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <!-- Cocoa dust -->
+  <circle cx="104" cy="48" r="2" fill="#4b2111"/>
+  <circle cx="116" cy="52" r="2" fill="#4b2111"/>
+  <circle cx="128" cy="49" r="1.8" fill="#4b2111"/>
+  <path d="M98 76 L96 128" stroke="#ffffff" stroke-opacity="0.2" stroke-width="4" stroke-linecap="round"/>
+</svg>

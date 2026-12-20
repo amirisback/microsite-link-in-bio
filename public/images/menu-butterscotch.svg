@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Butterscotch Sea Salt Cold Brew">
+  <defs>
+    <linearGradient id="bgButter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf1dc"/>
+      <stop offset="100%" stop-color="#f2d6a6"/>
+    </linearGradient>
+    <linearGradient id="drinkButter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="28%" stop-color="#f59e0b"/>
+      <stop offset="60%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#2c1306"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="url(#bgButter)"/>
+  <circle cx="195" cy="142" r="32" fill="#b45309" opacity="0.14"/>
+  <ellipse cx="120" cy="154" rx="46" ry="9" fill="#451a03" opacity="0.22"/>
+  <path d="M84 44 L156 44 L147 144 Q146 152 136 152 L104 152 Q94 152 93 144 Z" fill="url(#drinkButter)"/>
+  <!-- Foam top -->
+  <path d="M84 44 Q102 36 120 44 Q138 36 156 44 L154 68 Q136 74 120 67 Q104 74 86 68 Z" fill="#fffbeb"/>
+  <!-- Sea salt flakes -->
+  <circle cx="104" cy="54" r="2" fill="#f59e0b"/>
+  <circle cx="122" cy="50" r="2.2" fill="#d97706"/>
+  <circle cx="136" cy="57" r="1.8" fill="#f59e0b"/>
+  <rect x="98" y="80" width="22" height="22" rx="5" transform="rotate(-6 109 91)" fill="#d97706" fill-opacity="0.34"/>
+  <rect x="122" y="96" width="20" height="20" rx="5" transform="rotate(14 132 106)" fill="#d97706" fill-opacity="0.28"/>
+  <path d="M78 44 L162 44" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+</svg>

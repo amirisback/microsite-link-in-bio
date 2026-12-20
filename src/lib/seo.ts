@@ -8,7 +8,7 @@ import { i18n } from "@/i18n/config";
 // Base URL for the site — update in .env for production (trailing slashes stripped)
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
-const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Amir App";
+const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Kedai Kopi Senja";
 
 export const seoConfig = {
   siteUrl: SITE_URL,
@@ -60,9 +60,9 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/og-image.png`,
-        width: 1200,
-        height: 630,
+        url: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+        width: 512,
+        height: 512,
         alt: title,
       },
     ],
@@ -85,7 +85,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/og-image.png`],
+    images: images ?? [`${seoConfig.siteUrl}/images/avatar-senja.svg`],
   };
 }
 
@@ -99,14 +99,6 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
     inLanguage: locale === "id" ? "id-ID" : "en-US",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${seoConfig.siteUrl}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -119,7 +111,37 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     "@type": "Organization",
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
-    logo: `${seoConfig.siteUrl}/icon-512x512.svg`,
+    logo: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+  };
+}
+
+/**
+ * Generate JSON-LD structured data for a local coffee shop
+ */
+export function generateCafeJsonLd(): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    name: "Kedai Kopi Senja",
+    url: seoConfig.siteUrl,
+    image: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+    telephone: "+62-812-3456-7890",
+    priceRange: "Rp",
+    servesCuisine: "Coffee, Indonesian Beverages, Bakery",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Jl. Kemasan No. 42, Prenggan, Kotagede",
+      addressLocality: "Yogyakarta",
+      addressRegion: "DI Yogyakarta",
+      postalCode: "55172",
+      addressCountry: "ID",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: -7.8266,
+      longitude: 110.3999,
+    },
+    hasMenu: `${seoConfig.siteUrl}/menu`,
   };
 }
 
