@@ -11,7 +11,7 @@
       "name": "Es Kopi Susu Gula Aren",
       "category": "kopi-susu",
       "price": 18000,
-      "image": "/images/menu-aren.svg",
+      "image": "/images/menu-aren.webp",
       "description": "Espresso double shot house blend, susu segar creamy, dan gula aren organik Kulon Progo.",
       "tag": "Terlaris",
       "bestSeller": true
@@ -21,7 +21,7 @@
       "name": "Es Kopi Pandan Latte",
       "category": "kopi-susu",
       "price": 21000,
-      "image": "/images/menu-pandan.svg",
+      "image": "/images/menu-pandan.webp",
       "description": "Aroma daun pandan wangi berpadu susu oat ringan dan shot espresso lembut.",
       "tag": "Favorit",
       "bestSeller": true
@@ -31,7 +31,7 @@
       "name": "Butterscotch Sea Salt",
       "category": "kopi-susu",
       "price": 23000,
-      "image": "/images/menu-butterscotch.svg",
+      "image": "/images/menu-butterscotch.webp",
       "description": "Cold brew 16 jam dengan krim butterscotch gurih dan sentuhan garam laut halus.",
       "tag": "Baru",
       "bestSeller": true
@@ -41,7 +41,7 @@
       "name": "Matcha Uji Oat Latte",
       "category": "non-kopi",
       "price": 24000,
-      "image": "/images/menu-matcha.svg",
+      "image": "/images/menu-matcha.webp",
       "description": "Matcha ceremonial lembut tanpa rasa pahit berlebih dengan susu oat dingin.",
       "tag": "Favorit",
       "bestSeller": false
@@ -51,7 +51,7 @@
       "name": "Es Cokelat Rempah Jogja",
       "category": "non-kopi",
       "price": 20000,
-      "image": "/images/menu-cokelat.svg",
+      "image": "/images/menu-cokelat.webp",
       "description": "Cokelat hitam lokal berpadu kayu manis dan sedikit kapulaga yang menenangkan.",
       "bestSeller": true
     },
@@ -60,7 +60,7 @@
       "name": "Roti Bakar Gula Aren",
       "category": "camilan",
       "price": 15000,
-      "image": "/images/menu-croissant.svg",
+      "image": "/images/menu-croissant.webp",
       "description": "Roti tebal panggang mentega dengan saus gula aren kental dan keju parut.",
       "tag": "Pas Buat Kopi",
       "bestSeller": false
@@ -70,7 +70,7 @@
       "name": "Pisang Goreng Madu",
       "category": "camilan",
       "price": 16000,
-      "image": "/images/menu-singkong.svg",
+      "image": "/images/menu-singkong.webp",
       "description": "Pisang kepok krispi berlapis karamel madu hutan, disajikan hangat tiap pesanan.",
       "bestSeller": true
     },
@@ -79,7 +79,7 @@
       "name": "Kopi Susu Gula Aren 1L",
       "category": "botolan",
       "price": 78000,
-      "image": "/images/menu-botol.svg",
+      "image": "/images/menu-botol.webp",
       "description": "Setara 5–6 gelas. Tahan hingga 3 hari di kulkas, cocok untuk stok kerja atau kumpul keluarga.",
       "tag": "Hemat",
       "bestSeller": true
@@ -89,7 +89,7 @@
       "name": "Kopi Pandan Latte 1L",
       "category": "botolan",
       "price": 86000,
-      "image": "/images/menu-pandan.svg",
+      "image": "/images/menu-pandan.webp",
       "description": "Racikan pandan segar dalam botol kaca higienis ukuran 1 liter siap tuang.",
       "bestSeller": false
     }

@@ -60,7 +60,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+        url: `${seoConfig.siteUrl}/images/avatar-senja.webp`,
         width: 512,
         height: 512,
         alt: title,
@@ -85,7 +85,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/images/avatar-senja.svg`],
+    images: images ?? [`${seoConfig.siteUrl}/images/avatar-senja.webp`],
   };
 }
 
@@ -111,7 +111,7 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     "@type": "Organization",
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
-    logo: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+    logo: `${seoConfig.siteUrl}/images/avatar-senja.webp`,
   };
 }
 
@@ -124,7 +124,7 @@ export function generateCafeJsonLd(): Record<string, unknown> {
     "@type": "CafeOrCoffeeShop",
     name: "Kedai Kopi Senja",
     url: seoConfig.siteUrl,
-    image: `${seoConfig.siteUrl}/images/avatar-senja.svg`,
+    image: `${seoConfig.siteUrl}/images/avatar-senja.webp`,
     telephone: "+62-812-3456-7890",
     priceRange: "Rp",
     servesCuisine: "Coffee, Indonesian Beverages, Bakery",
